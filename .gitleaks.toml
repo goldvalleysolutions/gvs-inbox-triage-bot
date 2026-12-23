@@ -1,0 +1,9 @@
+# Gitleaks configuration for the factory gate.
+# Excludes .e2e/ which contains Core's test fixtures with dummy secrets
+# (test SSH keys and mock API keys used in Core's unit tests).
+# The actual repository is scanned; only the gitignored e2e test checkout is excluded.
+
+[allowlist]
+paths = [
+  '''^\.e2e/''',
+]
