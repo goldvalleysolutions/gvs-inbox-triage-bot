@@ -16,7 +16,7 @@ commands:
   build: docker build -q -f bot/Dockerfile -t inbox-triage-bot:verify . && scripts/inbox-triage-steps.sh inbox-triage-bot:verify
   coverage: ""
   audit: pip-audit -r tests/e2e/requirements.txt
-  secrets: gitleaks dir . -c .factory/.gitleaks.toml --redact --no-banner && semgrep scan --config p/ci --error --quiet --metrics=off --disable-version-check
+  secrets: gitleaks dir . --redact --no-banner && semgrep scan --config p/ci --error --quiet --metrics=off --disable-version-check
 
 intake:
   mode: manual
