@@ -3,6 +3,9 @@
 # (test SSH keys and mock API keys used in Core's unit tests).
 # The actual repository is scanned; only the gitignored e2e test checkout is excluded.
 
+[extend]
+useDefault = true
+
 [allowlist]
 paths = [
   '''^\.e2e/''',
